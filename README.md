@@ -89,7 +89,7 @@ Projeto voltado ao processamento e à análise de dados eleitorais.
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/wagnerRam?style=for-the-badge&label=Seguidores&logo=github&logoColor=22D3EE&labelColor=111827&color=22D3EE" alt="Seguidores no GitHub" />
-  <img src="https://img.shields.io/github/repos/wagnerRam?style=for-the-badge&label=Repositórios&logo=github&logoColor=22D3EE&labelColor=111827&color=22D3EE" alt="Repositórios públicos" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FwagnerRam&query=%24.public_repos&label=Reposit%C3%B3rios%20p%C3%BAblicos&style=for-the-badge&logo=github&logoColor=22D3EE&labelColor=111827&color=22D3EE" alt="Repositórios públicos" />
   <img src="https://img.shields.io/github/stars/wagnerRam?affiliations=OWNER&style=for-the-badge&label=Estrelas&logo=github&logoColor=22D3EE&labelColor=111827&color=22D3EE" alt="Estrelas dos repositórios" />
 </p>
 
