@@ -74,9 +74,22 @@ Projeto voltado ao processamento e à análise de dados eleitorais.
 
 ---
 
-## 📈 Estatísticas do GitHub
+## 📊 GitHub Analytics
 
-![Estatísticas do GitHub de Wagner](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wagnerRam&theme=tokyonight)
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wagnerRam&theme=tokyonight" alt="Estatísticas gerais do GitHub" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wagnerRam&theme=tokyonight" alt="Linguagens por repositório" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=wagnerRam&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
+</p>
+
+## 🏆 Conquistas
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=wagnerRam&theme=tokyonight&no-frame=true&row=1&column=6" alt="Conquistas do GitHub" />
+</p>
 
 ---
 
