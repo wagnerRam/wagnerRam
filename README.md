@@ -85,10 +85,12 @@ Projeto voltado ao processamento e à análise de dados eleitorais.
   <img src="https://streak-stats.demolab.com?user=wagnerRam&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
 </p>
 
-## 🏆 Conquistas
+## 🌐 Indicadores do perfil
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=wagnerRam&theme=algolia&no-frame=true&row=1&column=6" alt="Conquistas do GitHub" />
+  <img src="https://img.shields.io/github/followers/wagnerRam?style=for-the-badge&label=Seguidores&logo=github&logoColor=22D3EE&labelColor=111827&color=22D3EE" alt="Seguidores no GitHub" />
+  <img src="https://img.shields.io/github/repos/wagnerRam?style=for-the-badge&label=Repositórios&logo=github&logoColor=22D3EE&labelColor=111827&color=22D3EE" alt="Repositórios públicos" />
+  <img src="https://img.shields.io/github/stars/wagnerRam?affiliations=OWNER&style=for-the-badge&label=Estrelas&logo=github&logoColor=22D3EE&labelColor=111827&color=22D3EE" alt="Estrelas dos repositórios" />
 </p>
 
 ---
