@@ -1,6 +1,6 @@
 # Olá, eu sou Wagner Ramos 👋
 
-### Desenvolvedor de Software | Web, Mobile e Integrações | WLRamos.dev
+### Desenvolvedor de Software | Web, Mobile e Integrações | Fundador da WLRamos.dev
 
 Transformo ideias e necessidades reais em soluções digitais.
 
