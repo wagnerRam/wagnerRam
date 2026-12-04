@@ -77,18 +77,18 @@ Projeto voltado ao processamento e à análise de dados eleitorais.
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wagnerRam&theme=tokyonight" alt="Estatísticas gerais do GitHub" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wagnerRam&theme=tokyonight" alt="Linguagens por repositório" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wagnerRam&theme=github_dark&bg_color=111827&title_color=22D3EE&text_color=FFFFFF&icon_color=0EA5E9&border_color=374151" alt="Estatísticas gerais do GitHub" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wagnerRam&theme=github_dark&bg_color=111827&title_color=22D3EE&text_color=FFFFFF&icon_color=0EA5E9&border_color=374151&chart_color=22D3EE" alt="Linguagens por repositório" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=wagnerRam&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
+  <img src="https://streak-stats.demolab.com?user=wagnerRam&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
 </p>
 
 ## 🏆 Conquistas
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=wagnerRam&theme=tokyonight&no-frame=true&row=1&column=6" alt="Conquistas do GitHub" />
+  <img src="https://github-profile-trophy.vercel.app/?username=wagnerRam&theme=algolia&no-frame=true&row=1&column=6" alt="Conquistas do GitHub" />
 </p>
 
 ---
