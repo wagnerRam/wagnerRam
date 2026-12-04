@@ -76,7 +76,7 @@ Projeto voltado ao processamento e à análise de dados eleitorais.
 
 ## 📈 Estatísticas do GitHub
 
-![Estatísticas do GitHub de Wagner](https://github-readme-stats.vercel.app/api?username=wagnerRam&show_icons=true&theme=tokyonight)
+![Estatísticas do GitHub de Wagner](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wagnerRam&theme=tokyonight)
 
 ---
 
