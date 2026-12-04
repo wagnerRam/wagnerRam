@@ -1,12 +1,12 @@
-# Olá! Eu sou Wagner Ramos 👋
+# Olá, eu sou Wagner Ramos 👋
 
-### Desenvolvedor Full Stack | Web & Mobile | Fundador da WLRamos.dev
+### Desenvolvedor de Software | Web, Mobile e Integrações | WLRamos.dev
 
-Transformo ideias em soluções digitais.
+Transformo ideias e necessidades reais em soluções digitais.
 
-Sou desenvolvedor com foco em aplicações web, sistemas de gestão e integração de serviços. Gosto de construir projetos práticos, compreender cada etapa do desenvolvimento e criar soluções úteis, organizadas e acessíveis.
+Sou estudante de **Análise e Desenvolvimento de Sistemas** e desenvolvedor com interesse em aplicações web, sistemas de gestão, integração de serviços e automação de processos. Gosto de entender o problema, construir soluções práticas e evoluir cada projeto com organização e atenção à experiência de quem utiliza.
 
-Atualmente, estou aprimorando minhas habilidades em desenvolvimento Full Stack, tecnologias mobile e integração de inteligência artificial em aplicações.
+Atualmente, estou aprofundando meus conhecimentos em desenvolvimento Full Stack, tecnologias mobile e integração de inteligência artificial em aplicações.
 
 🌐 **Portfólio:** [WLRamos.dev](https://wlramos.dev.br)
 
@@ -15,62 +15,57 @@ Atualmente, estou aprimorando minhas habilidades em desenvolvimento Full Stack, 
 
 ---
 
-## 🧑‍💻 Sobre mim
+## 👨‍💻 Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas**, com interesse em desenvolvimento de software, integração de sistemas e resolução de problemas por meio da tecnologia.
+Meu foco é desenvolver software que resolva problemas e facilite processos. Tenho experiência prática em projetos que envolvem interfaces web, aplicações conectadas a banco de dados, painéis administrativos e integração entre sistemas.
 
-Tenho trabalhado em projetos que envolvem interfaces web, aplicações com banco de dados, painéis administrativos e automação de processos. Também estou ampliando meus estudos para o desenvolvimento mobile e soluções com inteligência artificial.
-
----
+Valorizo código organizado, aprendizado contínuo e soluções que façam sentido para quem vai utilizá-las. Também estou ampliando meus estudos em desenvolvimento mobile e aplicações com inteligência artificial.
 
 ## 🚀 Projetos em destaque
 
 ### ✂️ ThawBlack — Plataforma de gestão e agendamento
 
-Sistema para barbearias com fluxo de agendamento de clientes e painel administrativo.
+Plataforma para barbearias com site de apresentação, fluxo de agendamento para clientes e painel administrativo para apoiar a gestão do negócio.
 
-- [Acessar demonstração](https://thawblack-portfolio-8p2i.vercel.app/)
+- [Acessar site e agendamento](https://thawblack-portfolio-8p2i.vercel.app/)
 - [Acessar dashboard](https://thawblack-portfolio-8p2i.vercel.app/dashboard)
 - [Ver código-fonte](https://github.com/wagnerRam/thawblack-portfolio)
 
+**Tecnologias:** Next.js, React, TypeScript, Tailwind CSS e Supabase.
+
 ### 🦷 Odonto Prime — Website institucional
 
-Projeto web para o segmento odontológico, com foco na presença digital e apresentação dos serviços.
+Site demonstrativo para uma clínica odontológica, com apresentação de tratamentos, informações e canais de contato.
 
 - [Acessar demonstração](https://odonto-prime.wagner19ramos.workers.dev/)
 - [Ver código-fonte](https://github.com/wagnerRam/odonto-prime)
 
-### 📊 Election Pipeline — Análise de dados eleitorais
+### 📊 Election Pipeline — Processamento de dados
 
-Projeto voltado ao processamento e à análise de dados eleitorais.
+Projeto em Python voltado à organização e ao processamento de dados eleitorais.
 
 - [Ver código-fonte](https://github.com/wagnerRam/election_pipeline)
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## 🧰 Tecnologias e ferramentas
 
 **Desenvolvimento Web**
-- JavaScript, TypeScript
-- React, Next.js
-- HTML, CSS, Tailwind CSS
+- JavaScript · TypeScript
+- React · Next.js
+- HTML · CSS · Tailwind CSS
 
-**Desenvolvimento Mobile**
-- Flutter
-
-**Back-end e banco de dados**
+**Back-end e dados**
 - Python
-- Supabase, PostgreSQL
+- SQL · PostgreSQL · Supabase
 - Integração com APIs
 
-**Ferramentas e infraestrutura**
-- Git, GitHub
-- Vercel
+**Mobile**
+- Flutter
 
-**Em desenvolvimento**
-- Integração de inteligência artificial em aplicações
-- Arquitetura de aplicações Full Stack
-- Desenvolvimento de soluções mobile
+**Ferramentas e infraestrutura**
+- Git · GitHub
+- Vercel
 
 ---
 
@@ -97,10 +92,15 @@ Projeto voltado ao processamento e à análise de dados eleitorais.
 
 ## 🤝 Vamos nos conectar?
 
+Estou aberto a oportunidades na área de desenvolvimento de software e a projetos freelancer.
+
 - **Portfólio:** [wlramos.dev.br](https://wlramos.dev.br)
 - **LinkedIn:** [linkedin.com/in/wagnercarvalhoramos](https://www.linkedin.com/in/wagnercarvalhoramos/)
 - **GitHub:** [github.com/wagnerRam](https://github.com/wagnerRam)
 
 ---
 
-*WLRamos.dev — tecnologia, desenvolvimento e soluções digitais.*
+<p align="center">
+  <strong>WLRamos.dev</strong><br />
+  Tecnologia, desenvolvimento e soluções digitais.
+</p>
